@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Travelling Homeland</string>
+    <string name="visitor_analysis">Homeland Insights</string>
+    <string name="search_hint">Search places or locations...</string>
+    <string name="add_entry">Add Entry</string>
+    <string name="explore_places">Explore Places</string>
+    <string name="delete_confirm">Are you sure you want to remove this entry?</string>
+    <string name="analysis_placeholder">Add landmarks and food to see your homeland analysis.</string>
+</resources>
