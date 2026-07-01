@@ -1,15 +1,22 @@
 package com.example.finalprojectmyhomeland.data;
 
 import android.content.Context;
-
 import androidx.room.Database;
 import androidx.room.Room;
 import androidx.room.RoomDatabase;
-
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 
-@Database(entities = {Place.class, Festival.class, Food.class, CulturalIcon.class}, version = 3, exportSchema = false)
+@Database(entities = {
+        Place.class, 
+        Festival.class, 
+        Food.class, 
+        CulturalIcon.class, 
+        Hotel.class, 
+        Restaurant.class, 
+        Transport.class, 
+        User.class
+}, version = 4, exportSchema = false)
 public abstract class AppDatabase extends RoomDatabase {
     public abstract HomelandDao homelandDao();
 

@@ -49,6 +49,16 @@ dependencies {
     implementation(libs.lifecycle.viewmodel)
     implementation(libs.lifecycle.livedata)
 
+    // Navigation
+    implementation(libs.navigation.fragment)
+    implementation(libs.navigation.ui)
+
+    // UI & Graphics
+    implementation(libs.glide)
+    implementation(libs.lottie)
+    implementation(libs.mpandroidchart)
+    implementation(libs.play.maps)
+
     testImplementation(libs.junit)
     androidTestImplementation(libs.ext.junit)
     androidTestImplementation(libs.espresso.core)
